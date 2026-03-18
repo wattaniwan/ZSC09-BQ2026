@@ -1,0 +1,4 @@
+{"emp_id": 101, "emp_name": "สมชาย สายชง", "position": "Barista", "salary": 18000.0, "branch_id": 1}
+{"emp_id": 102, "emp_name": "สมหญิง ยิ้มแย้ม", "position": "Manager", "salary": 35000.0, "branch_id": 1}
+{"emp_id": 103, "emp_name": "วิชัย งานดี", "position": "Barista", "salary": 18000.0, "branch_id": 2}
+{"emp_id": 104, "emp_name": "นารี มีสุข", "position": "Barista", "salary": 17500.0, "branch_id": 3}
